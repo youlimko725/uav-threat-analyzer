@@ -1,4 +1,4 @@
-# Counter-UAV Threat Analyzer
+# UAV Threat Analyzer
 
 A full-stack MERN app that logs drone readings (velocity, distance, date)
 and scores each reading's threat level from its velocity and distance.
