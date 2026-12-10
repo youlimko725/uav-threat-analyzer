@@ -1,0 +1,41 @@
+{
+    "browserslist": {
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ],
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ]
+    },
+    "dependencies": {
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "react-router-dom": "^6.23.0",
+        "react-scripts": "5.0.1"
+    },
+    "devDependencies": {
+        "@testing-library/jest-dom": "^5.17.0",
+        "@testing-library/react": "^13.4.0"
+    },
+    "description": "Drone threat assessment UI",
+    "eslintConfig": {
+        "extends": [
+            "react-app"
+        ]
+    },
+    "license": "MIT",
+    "name": "counter-uav-threat-analyzer-frontend",
+    "private": true,
+    "proxy": "http://localhost:5000",
+    "scripts": {
+        "build": "react-scripts build",
+        "eject": "react-scripts eject",
+        "start": "react-scripts start",
+        "test": "react-scripts test"
+    },
+    "version": "2.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0"
+  },
+  "description": "Drone threat assessment API \u2014 velocity and distance in, threat level out",
+  "license": "MIT",
+  "main": "server.js",
+  "name": "counter-uav-threat-analyzer-backend",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test tests/threat.test.js tests/api.test.js"
+  },
+  "version": "2.0.0"
+}

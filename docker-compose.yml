@@ -1,0 +1,22 @@
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  api:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      # The API connects to the mongo service in this compose file.
+      # Override ATLAS_URI in a local .env file for a hosted cluster.
+      - ATLAS_URI=mongodb://mongo:27017/drone-threat
+      - PORT=5000
+    depends_on:
+      - mongo
+
+volumes:
+  mongo-data:
